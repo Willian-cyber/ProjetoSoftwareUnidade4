@@ -1,0 +1,1 @@
+Olá, este é um artefato de software para a atividade prática da disciplina Projeto de Software.
